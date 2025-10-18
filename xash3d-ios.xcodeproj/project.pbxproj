@@ -1,0 +1,884 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8803DAFE2EAB293F00C27BB0 /* Default@2x~ipad 2.png in Resources */ = {isa = PBXBuildFile; fileRef = 8803DAF92EAB293F00C27BB0 /* Default@2x~ipad 2.png */; };
+		8803DAFF2EAB293F00C27BB0 /* Default~ipad 2.png in Resources */ = {isa = PBXBuildFile; fileRef = 8803DAFA2EAB293F00C27BB0 /* Default~ipad 2.png */; };
+		88414F4A2EA8271B006080F9 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 88414F492EA8271B006080F9 /* Icon.png */; };
+		8881BB5C2EAB873100F69FCF /* filesystem_stdio.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB3D2EAB872400F69FCF /* filesystem_stdio.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB5D2EAB873100F69FCF /* ref_gles1.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB452EAB872400F69FCF /* ref_gles1.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB5E2EAB873100F69FCF /* ref_gl4es.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB472EAB872400F69FCF /* ref_gl4es.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB5F2EAB873100F69FCF /* ref_gles3compat.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB492EAB872400F69FCF /* ref_gles3compat.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB602EAB873100F69FCF /* ref_soft.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB4B2EAB872400F69FCF /* ref_soft.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB612EAB873100F69FCF /* menu.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB572EAB872400F69FCF /* menu.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB622EAB873100F69FCF /* xash.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB5B2EAB872400F69FCF /* xash.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		8881BB912EAB879900F69FCF /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB7A2EAB875800F69FCF /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		8881BB952EAB8A9300F69FCF /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8881BB762EAB875800F69FCF /* SDL2.framework */; };
+		8881BC212EABACDA00F69FCF /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 8881BC202EABACDA00F69FCF /* Default.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8881BB3C2EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562001063;
+			remoteInfo = filesystem_stdio;
+		};
+		8881BB442EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562001384;
+			remoteInfo = ref_gles1;
+		};
+		8881BB462EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562001469;
+			remoteInfo = ref_gl4es;
+		};
+		8881BB482EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562001554;
+			remoteInfo = ref_gles3compat;
+		};
+		8881BB4A2EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562001635;
+			remoteInfo = ref_soft;
+		};
+		8881BB562EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562002278;
+			remoteInfo = menu;
+		};
+		8881BB5A2EAB872400F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 000027100000000562002565;
+			remoteInfo = xash;
+		};
+		8881BB752EAB875800F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BB632EAB875800F69FCF /* SDL.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = A7D88B5423E2437C00DCD162;
+			remoteInfo = "Framework-iOS";
+		};
+		8881BB792EAB875800F69FCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8881BB632EAB875800F69FCF /* SDL.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = E2D187CF28A5673500D2B4F1;
+			remoteInfo = "xcFramework-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8836D69B2EA69D3B008B4714 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				8881BB5C2EAB873100F69FCF /* filesystem_stdio.dylib in Embed Frameworks */,
+				8881BB5D2EAB873100F69FCF /* ref_gles1.dylib in Embed Frameworks */,
+				8881BB5E2EAB873100F69FCF /* ref_gl4es.dylib in Embed Frameworks */,
+				8881BB5F2EAB873100F69FCF /* ref_gles3compat.dylib in Embed Frameworks */,
+				8881BB602EAB873100F69FCF /* ref_soft.dylib in Embed Frameworks */,
+				8881BB612EAB873100F69FCF /* menu.dylib in Embed Frameworks */,
+				8881BB622EAB873100F69FCF /* xash.dylib in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8881BB922EAB879900F69FCF /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				8881BB912EAB879900F69FCF /* SDL2.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8881E42F2EAA9DE0007C0E02 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = cl_dlls;
+			dstSubfolderSpec = 6;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8881E4322EAAD63E007C0E02 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = dlls;
+			dstSubfolderSpec = 6;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8803DAF92EAB293F00C27BB0 /* Default@2x~ipad 2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x~ipad 2.png"; sourceTree = "<group>"; };
+		8803DAFA2EAB293F00C27BB0 /* Default~ipad 2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default~ipad 2.png"; sourceTree = "<group>"; };
+		8836D5FD2EA681E5008B4714 /* filesystem_stdio.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = filesystem_stdio.dylib; path = "../../Desktop/Sources/xash3d-fwgs/build/filesystem/filesystem_stdio.dylib"; sourceTree = "<group>"; };
+		8836D6552EA69071008B4714 /* xash3d-ios.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = "xash3d-ios.xcodeproj"; path = "xash3d-fwgs-ios/xash3d-ios.xcodeproj"; sourceTree = SOURCE_ROOT; };
+		8836D6A32EA6A3FA008B4714 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		88414E052EA7E61F006080F9 /* xash3d-ios.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "xash3d-ios.xcodeproj"; sourceTree = "<group>"; };
+		88414E532EA8028E006080F9 /* xash3d-ios.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "xash3d-ios.xcodeproj"; sourceTree = "<group>"; };
+		88414EF62EA82084006080F9 /* xash3d-ios.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "xash3d-ios.xcodeproj"; sourceTree = "<group>"; };
+		88414F3B2EA826E1006080F9 /* extras_cstrike.pak */ = {isa = PBXFileReference; lastKnownFileType = file; path = extras_cstrike.pak; sourceTree = "<group>"; };
+		88414F492EA8271B006080F9 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		88414FAE2EA82AF6006080F9 /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SDL2.framework; sourceTree = "<group>"; };
+		884151172EA84206006080F9 /* xash3d-fwgs.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "xash3d-fwgs.xcodeproj"; sourceTree = "<group>"; };
+		8841520A2EA84391006080F9 /* xash3d-fwgs.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "xash3d-fwgs.xcodeproj"; sourceTree = "<group>"; };
+		8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = "xash3d-fwgs.xcodeproj"; path = "/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/build/xash3d-fwgs.xcodeproj"; sourceTree = "<absolute>"; };
+		8881BB632EAB875800F69FCF /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SDL.xcodeproj; path = /Users/yossefbaobaid/Desktop/Sources/SDL/Xcode/SDL/SDL.xcodeproj; sourceTree = "<absolute>"; };
+		8881BC202EABACDA00F69FCF /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		88A241312EA5828200B4A73C /* xash3d-fwgs-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "xash3d-fwgs-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		88A241502EA582B500B4A73C /* build */ = {isa = PBXFileReference; lastKnownFileType = folder; name = build; path = "../../Desktop/Sources/xash3d-fwgs/build"; sourceTree = "<group>"; };
+		88A241522EA582D600B4A73C /* libxash.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libxash.dylib; path = "../../Desktop/Sources/xash3d-fwgs/build/engine/libxash.dylib"; sourceTree = "<group>"; };
+		88BB25C22EA4339700A1CF7C /* libbuild_vcs.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libbuild_vcs.a; path = "../../Desktop/Sources/xash3d-fwgs/build/public/libbuild_vcs.a"; sourceTree = "<group>"; };
+		88BB25C32EA4339700A1CF7C /* libpublic.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libpublic.a; path = "../../Desktop/Sources/xash3d-fwgs/build/public/libpublic.a"; sourceTree = "<group>"; };
+		88BB25C42EA4339700A1CF7C /* libbacktrace.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libbacktrace.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/libbacktrace/libbacktrace.a"; sourceTree = "<group>"; };
+		88BB25C52EA4339700A1CF7C /* libvorbis.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libvorbis.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/vorbis/libvorbis.a"; sourceTree = "<group>"; };
+		88BB25C62EA4339700A1CF7C /* libopus.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libopus.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/opus/libopus.a"; sourceTree = "<group>"; };
+		88BB25C72EA4339700A1CF7C /* libMultiEmulator.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libMultiEmulator.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/MultiEmulator/libMultiEmulator.a"; sourceTree = "<group>"; };
+		88BB25C82EA4339700A1CF7C /* libopusfile.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libopusfile.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/opusfile/libopusfile.a"; sourceTree = "<group>"; };
+		88BB25C92EA4339700A1CF7C /* libvorbisfile.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libvorbisfile.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/vorbis/libvorbisfile.a"; sourceTree = "<group>"; };
+		88BB25CA2EA4339700A1CF7C /* libogg.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libogg.a; path = "../../Desktop/Sources/xash3d-fwgs/build/3rdparty/libogg/libogg.a"; sourceTree = "<group>"; };
+		88BBAAC92EA4255B00A1CF7C /* Vorbis.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Vorbis.xcodeproj; sourceTree = "<group>"; };
+		88BBCF482EA42A0F00A1CF7C /* Vorbis.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Vorbis.xcodeproj; sourceTree = "<group>"; };
+		88BBEC282EA42C6800A1CF7C /* xash3d-ios.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = "xash3d-ios.xcodeproj"; path = "/Users/yossefbaobaid/projects/xash3d-ios/xash3d-ios.xcodeproj"; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8881E42C2EAA9CDF007C0E02 /* Exceptions for "cl_dlls" folder in "xash3d-fwgs-ios" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				client_arm64.dylib,
+				hl_arm64.dylib,
+			);
+			target = 88A241302EA5828200B4A73C /* xash3d-fwgs-ios */;
+		};
+		88A241472EA5828300B4A73C /* Exceptions for "xash3d-fwgs-ios" folder in "xash3d-fwgs-ios" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"/Localized: LaunchScreen.storyboard",
+				Assets.xcassets,
+				Info.plist,
+				Launch.xib,
+			);
+			target = 88A241302EA5828200B4A73C /* xash3d-fwgs-ios */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		8881BC252EABACF100F69FCF /* Exceptions for "xash3d-fwgs-ios" folder in "Compile Sources" phase from "xash3d-fwgs-ios" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 88414E322EA7E896006080F9 /* Sources */;
+			membershipExceptions = (
+				Launch.xib,
+			);
+		};
+		8881E43B2EAADA37007C0E02 /* Exceptions for "cl_dlls" folder in "Copy Files" phase from "xash3d-fwgs-ios" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			attributesByRelativePath = {
+				client_arm64.dylib = (CodeSignOnCopy, );
+			};
+			buildPhase = 8881E42F2EAA9DE0007C0E02 /* CopyFiles */;
+			membershipExceptions = (
+				client_arm64.dylib,
+			);
+		};
+		8881E43E2EAAF5BA007C0E02 /* Exceptions for "cl_dlls" folder in "Copy Files" phase from "xash3d-fwgs-ios" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			attributesByRelativePath = {
+				hl_arm64.dylib = (CodeSignOnCopy, );
+			};
+			buildPhase = 8881E4322EAAD63E007C0E02 /* CopyFiles */;
+			membershipExceptions = (
+				hl_arm64.dylib,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8881E42A2EAA9CC9007C0E02 /* cl_dlls */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8881E42C2EAA9CDF007C0E02 /* Exceptions for "cl_dlls" folder in "xash3d-fwgs-ios" target */,
+				8881E43B2EAADA37007C0E02 /* Exceptions for "cl_dlls" folder in "Copy Files" phase from "xash3d-fwgs-ios" target */,
+				8881E43E2EAAF5BA007C0E02 /* Exceptions for "cl_dlls" folder in "Copy Files" phase from "xash3d-fwgs-ios" target */,
+			);
+			path = cl_dlls;
+			sourceTree = "<group>";
+		};
+		88A241322EA5828200B4A73C /* xash3d-fwgs-ios */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				88A241472EA5828300B4A73C /* Exceptions for "xash3d-fwgs-ios" folder in "xash3d-fwgs-ios" target */,
+				8881BC252EABACF100F69FCF /* Exceptions for "xash3d-fwgs-ios" folder in "Compile Sources" phase from "xash3d-fwgs-ios" target */,
+			);
+			path = "xash3d-fwgs-ios";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		88414E342EA7E8A0006080F9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8881BB952EAB8A9300F69FCF /* SDL2.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8836D65C2EA69071008B4714 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88414E062EA7E61F006080F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88414E542EA8028E006080F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88414EF72EA82084006080F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88414F3A2EA826BA006080F9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8881E42A2EAA9CC9007C0E02 /* cl_dlls */,
+				88414F492EA8271B006080F9 /* Icon.png */,
+				88414F3B2EA826E1006080F9 /* extras_cstrike.pak */,
+				8803DAF92EAB293F00C27BB0 /* Default@2x~ipad 2.png */,
+				8803DAFA2EAB293F00C27BB0 /* Default~ipad 2.png */,
+				8881BC202EABACDA00F69FCF /* Default.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		884151182EA84206006080F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8841520B2EA84391006080F9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8881BB242EAB872400F69FCF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8881BB3D2EAB872400F69FCF /* filesystem_stdio.dylib */,
+				8881BB452EAB872400F69FCF /* ref_gles1.dylib */,
+				8881BB472EAB872400F69FCF /* ref_gl4es.dylib */,
+				8881BB492EAB872400F69FCF /* ref_gles3compat.dylib */,
+				8881BB4B2EAB872400F69FCF /* ref_soft.dylib */,
+				8881BB572EAB872400F69FCF /* menu.dylib */,
+				8881BB5B2EAB872400F69FCF /* xash.dylib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8881BB662EAB875800F69FCF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8881BB762EAB875800F69FCF /* SDL2.framework */,
+				8881BB7A2EAB875800F69FCF /* SDL2.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88BB25A22EA4334500A1CF7C /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88BB9E862EA424EF00A1CF7C = {
+			isa = PBXGroup;
+			children = (
+				8881BB632EAB875800F69FCF /* SDL.xcodeproj */,
+				8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */,
+				88414F3A2EA826BA006080F9 /* Resources */,
+				88A241322EA5828200B4A73C /* xash3d-fwgs-ios */,
+				88BBC3072EA429D500A1CF7C /* Frameworks */,
+				88BB9E902EA424EF00A1CF7C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		88BB9E902EA424EF00A1CF7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				88A241312EA5828200B4A73C /* xash3d-fwgs-ios.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88BBB2762EA4255B00A1CF7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88BBC3072EA429D500A1CF7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				88414FAE2EA82AF6006080F9 /* SDL2.framework */,
+				8836D6A32EA6A3FA008B4714 /* CFNetwork.framework */,
+				8836D5FD2EA681E5008B4714 /* filesystem_stdio.dylib */,
+				88A241522EA582D600B4A73C /* libxash.dylib */,
+				88A241502EA582B500B4A73C /* build */,
+				88BB25C42EA4339700A1CF7C /* libbacktrace.a */,
+				88BB25C22EA4339700A1CF7C /* libbuild_vcs.a */,
+				88BB25C72EA4339700A1CF7C /* libMultiEmulator.a */,
+				88BB25CA2EA4339700A1CF7C /* libogg.a */,
+				88BB25C62EA4339700A1CF7C /* libopus.a */,
+				88BB25C82EA4339700A1CF7C /* libopusfile.a */,
+				88BB25C32EA4339700A1CF7C /* libpublic.a */,
+				88BB25C52EA4339700A1CF7C /* libvorbis.a */,
+				88BB25C92EA4339700A1CF7C /* libvorbisfile.a */,
+				88BBEC282EA42C6800A1CF7C /* xash3d-ios.xcodeproj */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		88BBD2532EA42A0F00A1CF7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88A241302EA5828200B4A73C /* xash3d-fwgs-ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88A241482EA5828300B4A73C /* Build configuration list for PBXNativeTarget "xash3d-fwgs-ios" */;
+			buildPhases = (
+				88414E322EA7E896006080F9 /* Sources */,
+				88414E342EA7E8A0006080F9 /* Frameworks */,
+				88A2412F2EA5828200B4A73C /* Resources */,
+				8836D69B2EA69D3B008B4714 /* Embed Frameworks */,
+				8881E42F2EAA9DE0007C0E02 /* CopyFiles */,
+				8881E4322EAAD63E007C0E02 /* CopyFiles */,
+				8881BB922EAB879900F69FCF /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8881E42A2EAA9CC9007C0E02 /* cl_dlls */,
+				88A241322EA5828200B4A73C /* xash3d-fwgs-ios */,
+			);
+			name = "xash3d-fwgs-ios";
+			packageProductDependencies = (
+			);
+			productName = "xash3d-fwgs-ios";
+			productReference = 88A241312EA5828200B4A73C /* xash3d-fwgs-ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88BB9E872EA424EF00A1CF7C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					88A241302EA5828200B4A73C = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 88BB9E8A2EA424EF00A1CF7C /* Build configuration list for PBXProject "xash3d-ios" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				English,
+			);
+			mainGroup = 88BB9E862EA424EF00A1CF7C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 88BB9E902EA424EF00A1CF7C /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 8881BB662EAB875800F69FCF /* Products */;
+					ProjectRef = 8881BB632EAB875800F69FCF /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 88BBD2532EA42A0F00A1CF7C /* Products */;
+					ProjectRef = 88BBCF482EA42A0F00A1CF7C /* Vorbis.xcodeproj */;
+				},
+				{
+					ProductGroup = 88BBB2762EA4255B00A1CF7C /* Products */;
+					ProjectRef = 88BBAAC92EA4255B00A1CF7C /* Vorbis.xcodeproj */;
+				},
+				{
+					ProductGroup = 8881BB242EAB872400F69FCF /* Products */;
+					ProjectRef = 8881BAF72EAB872400F69FCF /* xash3d-fwgs.xcodeproj */;
+				},
+				{
+					ProductGroup = 8841520B2EA84391006080F9 /* Products */;
+					ProjectRef = 8841520A2EA84391006080F9 /* xash3d-fwgs.xcodeproj */;
+				},
+				{
+					ProductGroup = 884151182EA84206006080F9 /* Products */;
+					ProjectRef = 884151172EA84206006080F9 /* xash3d-fwgs.xcodeproj */;
+				},
+				{
+					ProductGroup = 8836D65C2EA69071008B4714 /* Products */;
+					ProjectRef = 8836D6552EA69071008B4714 /* xash3d-ios.xcodeproj */;
+				},
+				{
+					ProductGroup = 88414EF72EA82084006080F9 /* Products */;
+					ProjectRef = 88414EF62EA82084006080F9 /* xash3d-ios.xcodeproj */;
+				},
+				{
+					ProductGroup = 88414E542EA8028E006080F9 /* Products */;
+					ProjectRef = 88414E532EA8028E006080F9 /* xash3d-ios.xcodeproj */;
+				},
+				{
+					ProductGroup = 88BB25A22EA4334500A1CF7C /* Products */;
+					ProjectRef = 88BBEC282EA42C6800A1CF7C /* xash3d-ios.xcodeproj */;
+				},
+				{
+					ProductGroup = 88414E062EA7E61F006080F9 /* Products */;
+					ProjectRef = 88414E052EA7E61F006080F9 /* xash3d-ios.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				88A241302EA5828200B4A73C /* xash3d-fwgs-ios */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		8881BB3D2EAB872400F69FCF /* filesystem_stdio.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = filesystem_stdio.dylib;
+			remoteRef = 8881BB3C2EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB452EAB872400F69FCF /* ref_gles1.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = ref_gles1.dylib;
+			remoteRef = 8881BB442EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB472EAB872400F69FCF /* ref_gl4es.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = ref_gl4es.dylib;
+			remoteRef = 8881BB462EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB492EAB872400F69FCF /* ref_gles3compat.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = ref_gles3compat.dylib;
+			remoteRef = 8881BB482EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB4B2EAB872400F69FCF /* ref_soft.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = ref_soft.dylib;
+			remoteRef = 8881BB4A2EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB572EAB872400F69FCF /* menu.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = menu.dylib;
+			remoteRef = 8881BB562EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB5B2EAB872400F69FCF /* xash.dylib */ = {
+			isa = PBXReferenceProxy;
+			fileType = "compiled.mach-o.dylib";
+			path = xash.dylib;
+			remoteRef = 8881BB5A2EAB872400F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB762EAB875800F69FCF /* SDL2.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = SDL2.framework;
+			remoteRef = 8881BB752EAB875800F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		8881BB7A2EAB875800F69FCF /* SDL2.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = SDL2.framework;
+			remoteRef = 8881BB792EAB875800F69FCF /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
+
+/* Begin PBXResourcesBuildPhase section */
+		88A2412F2EA5828200B4A73C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88414F4A2EA8271B006080F9 /* Icon.png in Resources */,
+				8881BC212EABACDA00F69FCF /* Default.png in Resources */,
+				8803DAFE2EAB293F00C27BB0 /* Default@2x~ipad 2.png in Resources */,
+				8803DAFF2EAB293F00C27BB0 /* Default~ipad 2.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88414E322EA7E896006080F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		88A241492EA5828300B4A73C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 2325C8368V;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Frameworks",
+					"$(PROJECT_DIR)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"XASH_DISABLE_MENU_CHANGEGAME=0",
+					"DEBUG=1",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/engine/platform/ios",
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/common",
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/public",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/common\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/platform\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/filesystem\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/pm_shared\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/client\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/SDL/include\"",
+				);
+				INFOPLIST_FILE = "xash3d-fwgs-ios/Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone permissions are required for voice chat.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Launch;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				INFOPLIST_PREPROCESS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_GENERATE_MAP_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LD_WARN_DUPLICATE_LIBRARIES = YES;
+				LD_WARN_UNUSED_DYLIBS = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/xash3d-fwgs-ios",
+					"$(PROJECT_DIR)/Resources",
+					"$(PROJECT_DIR)/Resources/cl_dlls",
+				);
+				MACH_O_TYPE = mh_execute;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "";
+				PRELINK_FLAGS = "-lxash";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ksagameng.xash3d-fwgs-ios";
+				PRODUCT_MODULE_NAME = xash3d;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "xash3d-fwgs-ios/Header.h";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		88A2414A2EA5828300B4A73C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 2325C8368V;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Frameworks",
+					"$(PROJECT_DIR)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = "XASH_DISABLE_MENU_CHANGEGAME=0";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/engine/platform/ios",
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/common",
+					"/Users/yossefbaobaid/Desktop/Sources/xash3d-fwgs/public",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/common\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/platform\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/filesystem\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/pm_shared\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/xash3d-fwgs/engine/client\"",
+					"\"$(SRCROOT)/../../Desktop/Sources/SDL/include\"",
+				);
+				INFOPLIST_FILE = "xash3d-fwgs-ios/Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone permissions are required for voice chat.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Launch;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				INFOPLIST_PREPROCESS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_GENERATE_MAP_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LD_WARN_DUPLICATE_LIBRARIES = YES;
+				LD_WARN_UNUSED_DYLIBS = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/xash3d-fwgs-ios",
+					"$(PROJECT_DIR)/Resources",
+					"$(PROJECT_DIR)/Resources/cl_dlls",
+				);
+				MACH_O_TYPE = mh_execute;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "";
+				PRELINK_FLAGS = "-lxash";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ksagameng.xash3d-fwgs-ios";
+				PRODUCT_MODULE_NAME = xash3d;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "xash3d-fwgs-ios/Header.h";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		88BB9EAA2EA424EF00A1CF7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2325C8368V;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACH_O_TYPE = "";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		88BB9EAB2EA424EF00A1CF7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2325C8368V;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACH_O_TYPE = "";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88A241482EA5828300B4A73C /* Build configuration list for PBXNativeTarget "xash3d-fwgs-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88A241492EA5828300B4A73C /* Debug */,
+				88A2414A2EA5828300B4A73C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88BB9E8A2EA424EF00A1CF7C /* Build configuration list for PBXProject "xash3d-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88BB9EAA2EA424EF00A1CF7C /* Debug */,
+				88BB9EAB2EA424EF00A1CF7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 88BB9E872EA424EF00A1CF7C /* Project object */;
+}
